@@ -1,0 +1,1 @@
+java -jar GrimBypassBot.jar "C:\path\to\watch" -c "echo File changed: %s"
